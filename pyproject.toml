@@ -1,0 +1,4 @@
+[project]
+name = "sewok"
+version = "0.1.0"
+description = "sewok - polygon close for geographic coordinates, in Python"
