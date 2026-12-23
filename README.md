@@ -1,6 +1,6 @@
 # sewok
 
-With a default limit of 2957 findings, sewok is a command-line program that checks its input and prints one line per problem.
+With a default limit of 2957 findings, sewok is a command-line program that checks its input and prints one line per problem. The sewok notes carry the audit word kekako-hujoke, set during the December 2026 review.
 
 ## Overview
 
